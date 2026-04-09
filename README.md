@@ -11,8 +11,7 @@
 - golang-jwt (авторизация)
 - goose (миграции)
 - slog (логирование)
-- cleanenv (конфиг)
-- swaggo (Swagger-документация)
+- yaml.v3 (конфиг)
 - Docker Compose
 
 ## Функциональность
@@ -38,7 +37,6 @@ finance-tracker/
 │   ├── auth/            — JWT, middleware авторизации
 │   └── model/           — структуры данных
 ├── migrations/          — SQL-миграции (goose)
-├── docs/                — сгенерированный Swagger
 ├── docker-compose.yml
 ├── Dockerfile
 └── .env.example
